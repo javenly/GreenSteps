@@ -1,0 +1,2027 @@
+[
+{
+"code": "1111A0",
+"name": "Fresh soybeans, canola, flaxseeds, and other oilseeds",
+"kg_per_usd": 0.635
+},
+{
+"code": "1111B0",
+"name": "Fresh wheat, corn, rice, and other grains",
+"kg_per_usd": 1.68
+},
+{
+"code": "111200",
+"name": "Fresh vegetables, melons, and potatoes",
+"kg_per_usd": 0.749
+},
+{
+"code": "111300",
+"name": "Fresh fruits and tree nuts",
+"kg_per_usd": 0.269
+},
+{
+"code": "111400",
+"name": "Greenhouse crops, mushrooms, nurseries, and flowers",
+"kg_per_usd": 0.627
+},
+{
+"code": "111900",
+"name": "Tobacco, cotton, sugarcane, peanuts, sugar beets, herbs and spices, and other crops",
+"kg_per_usd": 1.09
+},
+{
+"code": "112120",
+"name": "Dairies",
+"kg_per_usd": 1.99
+},
+{
+"code": "1121A0",
+"name": "Cattle ranches and feedlots",
+"kg_per_usd": 2.75
+},
+{
+"code": "112300",
+"name": "Poultry farms",
+"kg_per_usd": 0.935
+},
+{
+"code": "112A00",
+"name": "Animal farms and aquaculture ponds (except cattle and poultry)",
+"kg_per_usd": 1.19
+},
+{
+"code": "113000",
+"name": "Timber and raw forest products",
+"kg_per_usd": 0.333
+},
+{
+"code": "114000",
+"name": "Wild-caught fish and game",
+"kg_per_usd": 0.0807
+},
+{
+"code": "115000",
+"name": "Agriculture and forestry support",
+"kg_per_usd": 0.382
+},
+{
+"code": "211000",
+"name": "Unrefined oil and gas",
+"kg_per_usd": 0.842
+},
+{
+"code": "212100",
+"name": "Coal",
+"kg_per_usd": 1.54
+},
+{
+"code": "212230",
+"name": "Copper, nickel, lead, and zinc",
+"kg_per_usd": 0.331
+},
+{
+"code": "2122A0",
+"name": "Iron, gold, silver, and other metal ores",
+"kg_per_usd": 0.698
+},
+{
+"code": "212310",
+"name": "Dimensional stone",
+"kg_per_usd": 0.253
+},
+{
+"code": "2123A0",
+"name": "Sand, gravel, clay, phosphate, other nonmetallic minerals",
+"kg_per_usd": 0.388
+},
+{
+"code": "213111",
+"name": "Well drilling",
+"kg_per_usd": 0.121
+},
+{
+"code": "21311A",
+"name": "Other support activities for mining",
+"kg_per_usd": 0.213
+},
+{
+"code": "221100",
+"name": "Electricity",
+"kg_per_usd": 2.79
+},
+{
+"code": "221200",
+"name": "Natural gas",
+"kg_per_usd": 0.443
+},
+{
+"code": "221300",
+"name": "Water, wastewater treatment, and heat",
+"kg_per_usd": 0.392
+},
+{
+"code": "233210",
+"name": "Health care buildings",
+"kg_per_usd": 0.173
+},
+{
+"code": "233262",
+"name": "Schools and vocational buildings",
+"kg_per_usd": 0.207
+},
+{
+"code": "230301",
+"name": "Nonresidential building repair and maintenance",
+"kg_per_usd": 0.247
+},
+{
+"code": "230302",
+"name": "Residential building repair and maintenance",
+"kg_per_usd": 0.211
+},
+{
+"code": "2332A0",
+"name": "Commercial structures, including farm structures",
+"kg_per_usd": 0.27
+},
+{
+"code": "233412",
+"name": "Multifamily homes",
+"kg_per_usd": 0.193
+},
+{
+"code": "2334A0",
+"name": "Other residential structures",
+"kg_per_usd": 0.265
+},
+{
+"code": "233230",
+"name": "Manufacturing buildings",
+"kg_per_usd": 0.225
+},
+{
+"code": "2332D0",
+"name": "Other nonresidential structures",
+"kg_per_usd": 0.218
+},
+{
+"code": "233240",
+"name": "Utilities buildings and infrastructure",
+"kg_per_usd": 0.119
+},
+{
+"code": "233411",
+"name": "Single-family homes",
+"kg_per_usd": 0.211
+},
+{
+"code": "2332C0",
+"name": "Highways, streets, and bridges",
+"kg_per_usd": 0.247
+},
+{
+"code": "321100",
+"name": "Lumber and treated lumber",
+"kg_per_usd": 0.205
+},
+{
+"code": "321200",
+"name": "Plywood and veneer",
+"kg_per_usd": 0.284
+},
+{
+"code": "321910",
+"name": "Wooden windows, door, and flooring",
+"kg_per_usd": 0.173
+},
+{
+"code": "3219A0",
+"name": "Veneer, plywood, and engineered wood",
+"kg_per_usd": 0.234
+},
+{
+"code": "327100",
+"name": "Clay and ceramic products",
+"kg_per_usd": 0.28
+},
+{
+"code": "327200",
+"name": "Glass and glass products",
+"kg_per_usd": 0.381
+},
+{
+"code": "327310",
+"name": "Cement",
+"kg_per_usd": 3.82
+},
+{
+"code": "327320",
+"name": "Ready-mix concrete",
+"kg_per_usd": 0.666
+},
+{
+"code": "327330",
+"name": "Concrete pipe, bricks, and blocks",
+"kg_per_usd": 0.368
+},
+{
+"code": "327390",
+"name": "Other concrete products",
+"kg_per_usd": 0.353
+},
+{
+"code": "327400",
+"name": "Lime and gypsum products",
+"kg_per_usd": 1.65
+},
+{
+"code": "327910",
+"name": "Abrasive products",
+"kg_per_usd": 0.14
+},
+{
+"code": "327991",
+"name": "Cut stone and stone products",
+"kg_per_usd": 0.185
+},
+{
+"code": "327992",
+"name": "Ground or treated minerals and earth",
+"kg_per_usd": 0.331
+},
+{
+"code": "327993",
+"name": "Mineral wool",
+"kg_per_usd": 0.427
+},
+{
+"code": "327999",
+"name": "Other nonmetallic mineral products",
+"kg_per_usd": 0.704
+},
+{
+"code": "331110",
+"name": "Primary iron, steel, and ferroalloy products",
+"kg_per_usd": 0.699
+},
+{
+"code": "331200",
+"name": "Secondary steel products",
+"kg_per_usd": 0.396
+},
+{
+"code": "331313",
+"name": "Primary aluminum",
+"kg_per_usd": 0.741
+},
+{
+"code": "33131B",
+"name": "Processed aluminum products",
+"kg_per_usd": 0.404
+},
+{
+"code": "331410",
+"name": "Copper, gold and silver concentrates",
+"kg_per_usd": 0.403
+},
+{
+"code": "331420",
+"name": "Secondary copper products",
+"kg_per_usd": 0.403
+},
+{
+"code": "331490",
+"name": "Other secondary nonferrous metal products",
+"kg_per_usd": 0.447
+},
+{
+"code": "331510",
+"name": "Cast iron and steel",
+"kg_per_usd": 0.308
+},
+{
+"code": "331520",
+"name": "Nonferrous metal casts",
+"kg_per_usd": 0.289
+},
+{
+"code": "332114",
+"name": "Custom metal rolls",
+"kg_per_usd": 0.355
+},
+{
+"code": "33211A",
+"name": "All other forging, stamping, and sintering",
+"kg_per_usd": 0.398
+},
+{
+"code": "332119",
+"name": "Lids, jars, bottle caps, other metal closures and crowns",
+"kg_per_usd": 0.324
+},
+{
+"code": "332200",
+"name": "Cutlery and handtools",
+"kg_per_usd": 0.159
+},
+{
+"code": "332310",
+"name": "Metal structural products",
+"kg_per_usd": 0.429
+},
+{
+"code": "332320",
+"name": "Metal windows, doors, and architectural products",
+"kg_per_usd": 0.301
+},
+{
+"code": "332410",
+"name": "Power boilers and heat exchangers",
+"kg_per_usd": 0.226
+},
+{
+"code": "332420",
+"name": "Heavy gauge metal tanks",
+"kg_per_usd": 0.397
+},
+{
+"code": "332430",
+"name": "Light gauge metal cans, boxes, and containers",
+"kg_per_usd": 0.393
+},
+{
+"code": "332500",
+"name": "Metal hinges, keys, lock, and other hardware",
+"kg_per_usd": 0.248
+},
+{
+"code": "332600",
+"name": "Springs and wires",
+"kg_per_usd": 0.363
+},
+{
+"code": "332710",
+"name": "Machine shops",
+"kg_per_usd": 0.219
+},
+{
+"code": "332720",
+"name": "Screws, nuts, and bolts",
+"kg_per_usd": 0.276
+},
+{
+"code": "332800",
+"name": "Metal coatings, engravings, and heat treatments",
+"kg_per_usd": 0.334
+},
+{
+"code": "332913",
+"name": "Metal plumbing drains, faucets, valves, and other fittings",
+"kg_per_usd": 0.135
+},
+{
+"code": "33291A",
+"name": "Valve and fittings (except for plumbing)",
+"kg_per_usd": 0.149
+},
+{
+"code": "332991",
+"name": "Ball and roller bearings",
+"kg_per_usd": 0.171
+},
+{
+"code": "332996",
+"name": "Fabricated pipe and pipe fittings",
+"kg_per_usd": 0.202
+},
+{
+"code": "33299A",
+"name": "Ammunition, arms, ordnance, and related accessories",
+"kg_per_usd": 0.159
+},
+{
+"code": "332999",
+"name": "Misc. fabricated metal products",
+"kg_per_usd": 0.296
+},
+{
+"code": "333111",
+"name": "Farm machinery and equipment",
+"kg_per_usd": 0.146
+},
+{
+"code": "333112",
+"name": "Lawn and garden equipment",
+"kg_per_usd": 0.0572
+},
+{
+"code": "333120",
+"name": "Construction machinery",
+"kg_per_usd": 0.182
+},
+{
+"code": "333130",
+"name": "Mining and oil/gas field machinery",
+"kg_per_usd": 0.154
+},
+{
+"code": "333242",
+"name": "Semiconductor machinery",
+"kg_per_usd": 0.0859
+},
+{
+"code": "33329A",
+"name": "Machinery for the paper, textile, food or other industries (except semiconductor machinery)",
+"kg_per_usd": 0.169
+},
+{
+"code": "333314",
+"name": "Optical instruments and lenses",
+"kg_per_usd": 0.111
+},
+{
+"code": "333316",
+"name": "Photography and photocopying equipment",
+"kg_per_usd": 0.0763
+},
+{
+"code": "333318",
+"name": "Other commercial and service industry machinery",
+"kg_per_usd": 0.133
+},
+{
+"code": "333414",
+"name": "Heating equipment other than warm air furnaces",
+"kg_per_usd": 0.125
+},
+{
+"code": "333415",
+"name": "Air conditioning, refrigeration, and warm air heating equipment",
+"kg_per_usd": 0.214
+},
+{
+"code": "333413",
+"name": "Air purification and ventilation equipment",
+"kg_per_usd": 0.183
+},
+{
+"code": "333511",
+"name": "Industrial molds",
+"kg_per_usd": 0.159
+},
+{
+"code": "333514",
+"name": "Special tools, dies, jigs, and fixtures",
+"kg_per_usd": 0.144
+},
+{
+"code": "333517",
+"name": "Metal cutting and forming machine tools",
+"kg_per_usd": 0.134
+},
+{
+"code": "33351B",
+"name": "Cutting and machine tool accessory, rolling mill, and other metalworking machines",
+"kg_per_usd": 0.191
+},
+{
+"code": "333611",
+"name": "Turbines and turbine generator sets",
+"kg_per_usd": 0.136
+},
+{
+"code": "333612",
+"name": "Speed changers, industrial high-speed drives, and gears",
+"kg_per_usd": 0.151
+},
+{
+"code": "333613",
+"name": "Mechanical power transmission equipment",
+"kg_per_usd": 0.153
+},
+{
+"code": "333618",
+"name": "Other engine equipment",
+"kg_per_usd": 0.2
+},
+{
+"code": "333912",
+"name": "Air and gas compressors",
+"kg_per_usd": 0.195
+},
+{
+"code": "333914",
+"name": "Pumps and pumping equipment",
+"kg_per_usd": 0.149
+},
+{
+"code": "333920",
+"name": "Material handling equipment",
+"kg_per_usd": 0.247
+},
+{
+"code": "333991",
+"name": "Power tools",
+"kg_per_usd": 0.132
+},
+{
+"code": "333993",
+"name": "Packaging machinery",
+"kg_per_usd": 0.109
+},
+{
+"code": "333994",
+"name": "Industrial process furnaces and ovens",
+"kg_per_usd": 0.149
+},
+{
+"code": "33399A",
+"name": "Welding and soldering equipment, scales and balances, and other general purpose machinery",
+"kg_per_usd": 0.198
+},
+{
+"code": "33399B",
+"name": "Hydraulic pumps, motors, cylinders and actuators",
+"kg_per_usd": 0.206
+},
+{
+"code": "334111",
+"name": "Computers",
+"kg_per_usd": 0.0187
+},
+{
+"code": "334112",
+"name": "Computer storage device readers",
+"kg_per_usd": 0.0322
+},
+{
+"code": "334118",
+"name": "Computer terminals and other computer peripheral equipment",
+"kg_per_usd": 0.086
+},
+{
+"code": "334210",
+"name": "Telephones",
+"kg_per_usd": 0.0799
+},
+{
+"code": "334220",
+"name": "Wireless communications",
+"kg_per_usd": 0.0761
+},
+{
+"code": "334290",
+"name": "Communications equipment",
+"kg_per_usd": 0.0555
+},
+{
+"code": "334413",
+"name": "Semiconductors",
+"kg_per_usd": 0.156
+},
+{
+"code": "334418",
+"name": "Printed circuit and electronic assembly",
+"kg_per_usd": 0.0443
+},
+{
+"code": "33441A",
+"name": "Electronic capacitors, resistors, coils, transformers, connectors and other components (except semiconductors and printed circuit assemblies)",
+"kg_per_usd": 0.0826
+},
+{
+"code": "334510",
+"name": "Electromedical apparatuses",
+"kg_per_usd": 0.0717
+},
+{
+"code": "334511",
+"name": "Navigation instruments",
+"kg_per_usd": 0.0773
+},
+{
+"code": "334512",
+"name": "Automatic controls for HVAC and refrigeration equipment",
+"kg_per_usd": 0.079
+},
+{
+"code": "334513",
+"name": "Industrial process variable instruments",
+"kg_per_usd": 0.0789
+},
+{
+"code": "334514",
+"name": "Fluid meters and counting devices",
+"kg_per_usd": 0.127
+},
+{
+"code": "334515",
+"name": "Signal testing instruments",
+"kg_per_usd": 0.0736
+},
+{
+"code": "334516",
+"name": "Analytical laboratory instruments",
+"kg_per_usd": 0.101
+},
+{
+"code": "334517",
+"name": "Irradiation apparatuses",
+"kg_per_usd": 0.0749
+},
+{
+"code": "33451A",
+"name": "Watches, clocks, and other measuring and controlling devices",
+"kg_per_usd": 0.0894
+},
+{
+"code": "334300",
+"name": "Audio and video equipment",
+"kg_per_usd": 0.0591
+},
+{
+"code": "334610",
+"name": "External hard drives, CDs, other storage media",
+"kg_per_usd": 0.0484
+},
+{
+"code": "335110",
+"name": "Light bulbs",
+"kg_per_usd": 0.0655
+},
+{
+"code": "335120",
+"name": "Light fixtures",
+"kg_per_usd": 0.149
+},
+{
+"code": "335210",
+"name": "Small electrical appliances",
+"kg_per_usd": 0.113
+},
+{
+"code": "335220",
+"name": "Major home appliances",
+"kg_per_usd": 0.175
+},
+{
+"code": "335311",
+"name": "Specialty transformers",
+"kg_per_usd": 0.218
+},
+{
+"code": "335312",
+"name": "Motors and generators",
+"kg_per_usd": 0.191
+},
+{
+"code": "335313",
+"name": "Switchgear and switchboards",
+"kg_per_usd": 0.174
+},
+{
+"code": "335314",
+"name": "Relay and industrial controls",
+"kg_per_usd": 0.137
+},
+{
+"code": "335911",
+"name": "Storage batteries",
+"kg_per_usd": 0.343
+},
+{
+"code": "335912",
+"name": "Primary batteries",
+"kg_per_usd": 0.0447
+},
+{
+"code": "335920",
+"name": "Communication and energy wire and cable",
+"kg_per_usd": 0.27
+},
+{
+"code": "335930",
+"name": "Wiring devices",
+"kg_per_usd": 0.144
+},
+{
+"code": "335991",
+"name": "Carbon and graphite products",
+"kg_per_usd": 0.323
+},
+{
+"code": "335999",
+"name": "Other miscellaneous electrical equipment and components",
+"kg_per_usd": 0.164
+},
+{
+"code": "336111",
+"name": "Automobiles",
+"kg_per_usd": 0.138
+},
+{
+"code": "336112",
+"name": "Pickup trucks, vans, and SUVs",
+"kg_per_usd": 0.302
+},
+{
+"code": "336120",
+"name": "Heavy duty trucks",
+"kg_per_usd": 0.299
+},
+{
+"code": "336211",
+"name": "Vehicle bodies",
+"kg_per_usd": 0.311
+},
+{
+"code": "336212",
+"name": "Truck trailers",
+"kg_per_usd": 0.398
+},
+{
+"code": "336213",
+"name": "Motor homes",
+"kg_per_usd": 0.0203
+},
+{
+"code": "336214",
+"name": "Travel trailer and campers",
+"kg_per_usd": 0.295
+},
+{
+"code": "336310",
+"name": "Vehicle engines and engine parts",
+"kg_per_usd": 0.239
+},
+{
+"code": "336320",
+"name": "Vehicle electrical and electronic equipment",
+"kg_per_usd": 0.217
+},
+{
+"code": "336350",
+"name": "Transmission and power train parts",
+"kg_per_usd": 0.475
+},
+{
+"code": "336360",
+"name": "Vehicle seating and interior trim (upholstery)",
+"kg_per_usd": 0.272
+},
+{
+"code": "336370",
+"name": "Vehicle metal stamping",
+"kg_per_usd": 0.332
+},
+{
+"code": "336390",
+"name": "Other vehicle parts",
+"kg_per_usd": 0.271
+},
+{
+"code": "3363A0",
+"name": "Motor vehicle steering, suspension components (except spring), and brake systems",
+"kg_per_usd": 0.26
+},
+{
+"code": "336411",
+"name": "Aircraft",
+"kg_per_usd": 0.11
+},
+{
+"code": "336412",
+"name": "Aircraft engines and parts",
+"kg_per_usd": 0.126
+},
+{
+"code": "336413",
+"name": "Other aircraft parts",
+"kg_per_usd": 0.122
+},
+{
+"code": "336414",
+"name": "Guided missiles and space vehicles",
+"kg_per_usd": 0.096
+},
+{
+"code": "33641A",
+"name": "Propulsion units and parts for space vehicles and guided missiles",
+"kg_per_usd": 0.166
+},
+{
+"code": "336500",
+"name": "Railroad rolling stock",
+"kg_per_usd": 0.257
+},
+{
+"code": "336611",
+"name": "Ships and ship repair",
+"kg_per_usd": 0.14
+},
+{
+"code": "336612",
+"name": "Boats",
+"kg_per_usd": 0.139
+},
+{
+"code": "336991",
+"name": "Motorcycle, bicycle, and parts",
+"kg_per_usd": 0.16
+},
+{
+"code": "336992",
+"name": "Military armored vehicles and tanks",
+"kg_per_usd": 0.217
+},
+{
+"code": "336999",
+"name": "Other transportation equipment",
+"kg_per_usd": 0.167
+},
+{
+"code": "337110",
+"name": "Wood kitchen cabinets and countertops",
+"kg_per_usd": 0.0993
+},
+{
+"code": "337121",
+"name": "Home furniture - upholstered",
+"kg_per_usd": 0.197
+},
+{
+"code": "337122",
+"name": "Home furniture - wood, nonupholstered",
+"kg_per_usd": 0.184
+},
+{
+"code": "337127",
+"name": "Institutional furniture",
+"kg_per_usd": 0.178
+},
+{
+"code": "33712N",
+"name": "Home furniture - cabinets and non-wood, nonupholstered",
+"kg_per_usd": 0.219
+},
+{
+"code": "337215",
+"name": "Shelving and lockers",
+"kg_per_usd": 0.215
+},
+{
+"code": "33721A",
+"name": "Office furniture and custom architectural woodwork and millwork",
+"kg_per_usd": 0.165
+},
+{
+"code": "337900",
+"name": "Mattresses, blinds and shades",
+"kg_per_usd": 0.234
+},
+{
+"code": "339112",
+"name": "Surgical and medical instruments",
+"kg_per_usd": 0.0691
+},
+{
+"code": "339113",
+"name": "Surgical appliance and supplies",
+"kg_per_usd": 0.0857
+},
+{
+"code": "339114",
+"name": "Dental equipment and supplies",
+"kg_per_usd": 0.134
+},
+{
+"code": "339115",
+"name": "Ophthalmic goods",
+"kg_per_usd": 0.0738
+},
+{
+"code": "339116",
+"name": "Dental laboratories",
+"kg_per_usd": 0.0758
+},
+{
+"code": "339910",
+"name": "Jewelry and silverware",
+"kg_per_usd": 0.127
+},
+{
+"code": "339920",
+"name": "Sporting and athletic goods",
+"kg_per_usd": 0.108
+},
+{
+"code": "339930",
+"name": "Dolls, toys, and games",
+"kg_per_usd": 0.087
+},
+{
+"code": "339940",
+"name": "Office supplies (not paper)",
+"kg_per_usd": 0.196
+},
+{
+"code": "339950",
+"name": "Signs",
+"kg_per_usd": 0.163
+},
+{
+"code": "339990",
+"name": "Gaskets, seals, musical instruments, fasteners, brooms, brushes, mop and other misc. goods",
+"kg_per_usd": 0.136
+},
+{
+"code": "311111",
+"name": "Dog and cat food",
+"kg_per_usd": 0.535
+},
+{
+"code": "311119",
+"name": "Other animal food",
+"kg_per_usd": 0.627
+},
+{
+"code": "311210",
+"name": "Flours and malts",
+"kg_per_usd": 1.04
+},
+{
+"code": "311221",
+"name": "Corn products",
+"kg_per_usd": 1.28
+},
+{
+"code": "311225",
+"name": "Refined vegetable, olive, and seed oils",
+"kg_per_usd": 0.623
+},
+{
+"code": "311224",
+"name": "Vegetable oils and by-products",
+"kg_per_usd": 0.573
+},
+{
+"code": "311230",
+"name": "Breakfast cereals",
+"kg_per_usd": 0.433
+},
+{
+"code": "311300",
+"name": "Sugar, candy, and chocolate",
+"kg_per_usd": 0.425
+},
+{
+"code": "311410",
+"name": "Frozen food",
+"kg_per_usd": 0.531
+},
+{
+"code": "311420",
+"name": "Fruit and vegetable preservation",
+"kg_per_usd": 0.435
+},
+{
+"code": "311513",
+"name": "Cheese",
+"kg_per_usd": 1.08
+},
+{
+"code": "311514",
+"name": "Dry, condensed, and evaporated dairy",
+"kg_per_usd": 0.785
+},
+{
+"code": "31151A",
+"name": "Fluid milk and butter",
+"kg_per_usd": 1.01
+},
+{
+"code": "311520",
+"name": "Ice cream and frozen desserts",
+"kg_per_usd": 0.537
+},
+{
+"code": "311615",
+"name": "Packaged poultry",
+"kg_per_usd": 0.47
+},
+{
+"code": "31161A",
+"name": "Packaged meat (except poultry)",
+"kg_per_usd": 1.46
+},
+{
+"code": "311700",
+"name": "Seafood",
+"kg_per_usd": 0.348
+},
+{
+"code": "311810",
+"name": "Bread and other baked goods",
+"kg_per_usd": 0.309
+},
+{
+"code": "3118A0",
+"name": "Cookies, crackers, pastas, and tortillas",
+"kg_per_usd": 0.429
+},
+{
+"code": "311910",
+"name": "Snack foods",
+"kg_per_usd": 0.39
+},
+{
+"code": "311920",
+"name": "Coffee and tea",
+"kg_per_usd": 0.343
+},
+{
+"code": "311930",
+"name": "Flavored drink concentrates",
+"kg_per_usd": 0.201
+},
+{
+"code": "311940",
+"name": "Seasonings and dressings",
+"kg_per_usd": 0.353
+},
+{
+"code": "311990",
+"name": "All other foods",
+"kg_per_usd": 0.43
+},
+{
+"code": "312110",
+"name": "Soft drinks, bottled water, and ice",
+"kg_per_usd": 0.282
+},
+{
+"code": "312120",
+"name": "Breweries and beer",
+"kg_per_usd": 0.203
+},
+{
+"code": "312130",
+"name": "Wineries and wine",
+"kg_per_usd": 0.0984
+},
+{
+"code": "312140",
+"name": "Distilleries and spirits",
+"kg_per_usd": 0.171
+},
+{
+"code": "312200",
+"name": "Tobacco products",
+"kg_per_usd": 0.0966
+},
+{
+"code": "313100",
+"name": "Fiber, yarn, and thread",
+"kg_per_usd": 0.619
+},
+{
+"code": "313200",
+"name": "Fabric",
+"kg_per_usd": 0.42
+},
+{
+"code": "313300",
+"name": "Finished and coated fabric",
+"kg_per_usd": 0.446
+},
+{
+"code": "314110",
+"name": "Carpets and rugs",
+"kg_per_usd": 0.144
+},
+{
+"code": "314120",
+"name": "Curtains and linens",
+"kg_per_usd": 0.272
+},
+{
+"code": "314900",
+"name": "Other textiles",
+"kg_per_usd": 0.238
+},
+{
+"code": "315000",
+"name": "Clothing",
+"kg_per_usd": 0.0822
+},
+{
+"code": "316000",
+"name": "Leather",
+"kg_per_usd": 0.183
+},
+{
+"code": "322110",
+"name": "Wood pulp",
+"kg_per_usd": 0.861
+},
+{
+"code": "322120",
+"name": "Paper",
+"kg_per_usd": 0.588
+},
+{
+"code": "322130",
+"name": "Cardboard",
+"kg_per_usd": 0.734
+},
+{
+"code": "322210",
+"name": "Cardboard containers",
+"kg_per_usd": 0.43
+},
+{
+"code": "322220",
+"name": "Paper bags and coated paper",
+"kg_per_usd": 0.348
+},
+{
+"code": "322230",
+"name": "Stationery",
+"kg_per_usd": 0.336
+},
+{
+"code": "322291",
+"name": "Sanitary paper (tissues, napkins, diapers, etc.)",
+"kg_per_usd": 0.45
+},
+{
+"code": "322299",
+"name": "All other converted paper products",
+"kg_per_usd": 0.384
+},
+{
+"code": "323110",
+"name": "Books, newspapers, magazines, and other print media",
+"kg_per_usd": 0.204
+},
+{
+"code": "323120",
+"name": "Printing support",
+"kg_per_usd": 0.17
+},
+{
+"code": "324110",
+"name": "Gasoline, fuels, and by-products of petroleum refining",
+"kg_per_usd": 0.651
+},
+{
+"code": "324121",
+"name": "Asphalt pavement",
+"kg_per_usd": 0.685
+},
+{
+"code": "324122",
+"name": "Asphalt shingles",
+"kg_per_usd": 0.447
+},
+{
+"code": "324190",
+"name": "Other petroleum and coal products",
+"kg_per_usd": 0.618
+},
+{
+"code": "325110",
+"name": "Petrochemicals",
+"kg_per_usd": 1.1
+},
+{
+"code": "325120",
+"name": "Compressed gases",
+"kg_per_usd": 2.64
+},
+{
+"code": "325130",
+"name": "Synthetic dyes and pigments",
+"kg_per_usd": 0.535
+},
+{
+"code": "325180",
+"name": "Other basic inorganic chemicals",
+"kg_per_usd": 0.599
+},
+{
+"code": "325190",
+"name": "Other basic organic chemicals",
+"kg_per_usd": 0.881
+},
+{
+"code": "325211",
+"name": "Plastics",
+"kg_per_usd": 0.837
+},
+{
+"code": "3252A0",
+"name": "Synthetic rubber and artificial and synthetic fibers",
+"kg_per_usd": 0.628
+},
+{
+"code": "325411",
+"name": "Medicinal and botanical ingredients",
+"kg_per_usd": 0.151
+},
+{
+"code": "325412",
+"name": "Pharmaceutical products (pills, powders, solutions, etc.)",
+"kg_per_usd": 0.0533
+},
+{
+"code": "325413",
+"name": "Blood sugar, pregnancy, and other diagnostic test kits",
+"kg_per_usd": 0.191
+},
+{
+"code": "325414",
+"name": "Vaccines and other biological medical products",
+"kg_per_usd": 0.0819
+},
+{
+"code": "325310",
+"name": "Fertilizers",
+"kg_per_usd": 1.15
+},
+{
+"code": "325320",
+"name": "Pesticides",
+"kg_per_usd": 0.331
+},
+{
+"code": "325510",
+"name": "Paints and coatings",
+"kg_per_usd": 0.392
+},
+{
+"code": "325520",
+"name": "Adhesives",
+"kg_per_usd": 0.449
+},
+{
+"code": "325610",
+"name": "Soap and cleaning compounds",
+"kg_per_usd": 0.318
+},
+{
+"code": "325620",
+"name": "Toiletries",
+"kg_per_usd": 0.148
+},
+{
+"code": "325910",
+"name": "Ink and ink cartridges",
+"kg_per_usd": 0.298
+},
+{
+"code": "3259A0",
+"name": "Chemicals (except basic chemicals, agrichemicals, polymers, paints, pharmaceuticals, soaps, cleaning compounds)",
+"kg_per_usd": 0.43
+},
+{
+"code": "326110",
+"name": "Plastic bags, films, and sheets",
+"kg_per_usd": 0.494
+},
+{
+"code": "326120",
+"name": "Plastic pipe, fittings, and sausage casings",
+"kg_per_usd": 0.463
+},
+{
+"code": "326130",
+"name": "Laminated plastic plates and shapes",
+"kg_per_usd": 0.379
+},
+{
+"code": "326140",
+"name": "Polystyrene foam products",
+"kg_per_usd": 0.416
+},
+{
+"code": "326150",
+"name": "Urethane and other foam products",
+"kg_per_usd": 0.279
+},
+{
+"code": "326160",
+"name": "Plastic bottles",
+"kg_per_usd": 0.455
+},
+{
+"code": "326190",
+"name": "Other plastic products",
+"kg_per_usd": 0.326
+},
+{
+"code": "326210",
+"name": "Rubber tires",
+"kg_per_usd": 0.217
+},
+{
+"code": "326220",
+"name": "Rubber and plastic belts and hoses",
+"kg_per_usd": 0.258
+},
+{
+"code": "326290",
+"name": "Other rubber products",
+"kg_per_usd": 0.277
+},
+{
+"code": "423100",
+"name": "Motor vehicle and motor vehicle parts and supplies",
+"kg_per_usd": 0.118
+},
+{
+"code": "423400",
+"name": "Professional and commercial equipment and supplies",
+"kg_per_usd": 0.0488
+},
+{
+"code": "423600",
+"name": "Household appliances and electrical and electronic goods",
+"kg_per_usd": 0.0989
+},
+{
+"code": "423800",
+"name": "Machinery, equipment, and supplies",
+"kg_per_usd": 0.0879
+},
+{
+"code": "423A00",
+"name": "Other durable goods merchant wholesalers",
+"kg_per_usd": 0.0918
+},
+{
+"code": "424200",
+"name": "Drugs and druggists sundries",
+"kg_per_usd": 0.0714
+},
+{
+"code": "424400",
+"name": "Grocery and related product wholesalers",
+"kg_per_usd": 0.0897
+},
+{
+"code": "424700",
+"name": "Petroleum and petroleum products",
+"kg_per_usd": 0.0612
+},
+{
+"code": "424A00",
+"name": "Other nondurable goods merchant wholesalers",
+"kg_per_usd": 0.0693
+},
+{
+"code": "425000",
+"name": "Wholesale electronic markets and agents and brokers",
+"kg_per_usd": 0.107
+},
+{
+"code": "441000",
+"name": "Vehicles and parts sales",
+"kg_per_usd": 0.114
+},
+{
+"code": "445000",
+"name": "Food and beverage stores",
+"kg_per_usd": 0.152
+},
+{
+"code": "452000",
+"name": "General merchandise stores",
+"kg_per_usd": 0.102
+},
+{
+"code": "444000",
+"name": "Building material and garden equipment and supplies dealers",
+"kg_per_usd": 0.097
+},
+{
+"code": "446000",
+"name": "Health and personal care stores",
+"kg_per_usd": 0.0869
+},
+{
+"code": "447000",
+"name": "Gasoline stations",
+"kg_per_usd": 0.253
+},
+{
+"code": "448000",
+"name": "Clothing and clothing accessories stores",
+"kg_per_usd": 0.1
+},
+{
+"code": "454000",
+"name": "Nonstore retailers",
+"kg_per_usd": 0.079
+},
+{
+"code": "4B0000",
+"name": "Other retail",
+"kg_per_usd": 0.0847
+},
+{
+"code": "481000",
+"name": "Air transport",
+"kg_per_usd": 0.785
+},
+{
+"code": "482000",
+"name": "Rail transport",
+"kg_per_usd": 0.507
+},
+{
+"code": "483000",
+"name": "Water transport (boats, ships, ferries)",
+"kg_per_usd": 1.07
+},
+{
+"code": "484000",
+"name": "Truck transport",
+"kg_per_usd": 0.446
+},
+{
+"code": "485000",
+"name": "Passenger ground transport",
+"kg_per_usd": 0.416
+},
+{
+"code": "486000",
+"name": "Pipeline transport",
+"kg_per_usd": 1.37
+},
+{
+"code": "48A000",
+"name": "Scenic and sightseeing transportation and support activities for transportation",
+"kg_per_usd": 0.0855
+},
+{
+"code": "492000",
+"name": "Couriers and messengers",
+"kg_per_usd": 0.165
+},
+{
+"code": "493000",
+"name": "Warehousing",
+"kg_per_usd": 0.18
+},
+{
+"code": "511110",
+"name": "Newspapers",
+"kg_per_usd": 0.0336
+},
+{
+"code": "511120",
+"name": "Magazines and journals",
+"kg_per_usd": 0.0377
+},
+{
+"code": "511130",
+"name": "Books",
+"kg_per_usd": 0.0721
+},
+{
+"code": "5111A0",
+"name": "Directory, mailing list, and other publishers",
+"kg_per_usd": 0.0518
+},
+{
+"code": "511200",
+"name": "Software",
+"kg_per_usd": 0.0179
+},
+{
+"code": "512100",
+"name": "Movies and film",
+"kg_per_usd": 0.045
+},
+{
+"code": "512200",
+"name": "Sound recording",
+"kg_per_usd": 0.0242
+},
+{
+"code": "515100",
+"name": "Radio and television",
+"kg_per_usd": 0.0538
+},
+{
+"code": "515200",
+"name": "Cable and subscription programming",
+"kg_per_usd": 0.0684
+},
+{
+"code": "517110",
+"name": "Telecommunications",
+"kg_per_usd": 0.0705
+},
+{
+"code": "517210",
+"name": "Wireless telecommunications",
+"kg_per_usd": 0.0656
+},
+{
+"code": "517A00",
+"name": "Satellite, telecommunications resellers, and all other telecommunications",
+"kg_per_usd": 0.0738
+},
+{
+"code": "518200",
+"name": "Data processing and hosting",
+"kg_per_usd": 0.0811
+},
+{
+"code": "519130",
+"name": "Internet publishing and broadcasting",
+"kg_per_usd": 0.0672
+},
+{
+"code": "5191A0",
+"name": "News syndicates, libraries, archives, Internet publishing and all other information services",
+"kg_per_usd": 0.0713
+},
+{
+"code": "522A00",
+"name": "Nondepository credit intermediation and related activities",
+"kg_per_usd": 0.0313
+},
+{
+"code": "52A000",
+"name": "Monetary authorities and depository credit intermediation",
+"kg_per_usd": 0.0261
+},
+{
+"code": "523900",
+"name": "Investment advice, portfolio management, and other financial advising services",
+"kg_per_usd": 0.072
+},
+{
+"code": "523A00",
+"name": "Securities and commodities brokerage and exchanges",
+"kg_per_usd": 0.0368
+},
+{
+"code": "524113",
+"name": "Direct life insurance carriers",
+"kg_per_usd": 0.0331
+},
+{
+"code": "5241XX",
+"name": "Insurance carriers, except direct life",
+"kg_per_usd": 0.0224
+},
+{
+"code": "524200",
+"name": "Insurance agencies and brokerages",
+"kg_per_usd": 0.0129
+},
+{
+"code": "525000",
+"name": "Funds, trusts, and financial vehicles",
+"kg_per_usd": 0.118
+},
+{
+"code": "531HSO",
+"name": "Owner-occupied housing",
+"kg_per_usd": 0.0129
+},
+{
+"code": "531HST",
+"name": "Tenant-occupied housing",
+"kg_per_usd": 0.0108
+},
+{
+"code": "531ORE",
+"name": "Other real estate",
+"kg_per_usd": 0.187
+},
+{
+"code": "532100",
+"name": "Vehicle rental and leasing",
+"kg_per_usd": 0.137
+},
+{
+"code": "532400",
+"name": "Commercial equipment rental",
+"kg_per_usd": 0.097
+},
+{
+"code": "532A00",
+"name": "Consumer goods and general rental centers",
+"kg_per_usd": 0.08
+},
+{
+"code": "533000",
+"name": "Lessors of nonfinancial intangible assets",
+"kg_per_usd": 0.0539
+},
+{
+"code": "541100",
+"name": "Legal services",
+"kg_per_usd": 0.025
+},
+{
+"code": "541511",
+"name": "Custom computer programming",
+"kg_per_usd": 0.0282
+},
+{
+"code": "541512",
+"name": "Computer systems design",
+"kg_per_usd": 0.0667
+},
+{
+"code": "54151A",
+"name": "Other computer related services, including facilities management",
+"kg_per_usd": 0.0597
+},
+{
+"code": "541200",
+"name": "Accounting, tax preparation, bookkeeping, and payroll",
+"kg_per_usd": 0.034
+},
+{
+"code": "541300",
+"name": "Architectural, engineering, and related services",
+"kg_per_usd": 0.0796
+},
+{
+"code": "541610",
+"name": "Management consulting",
+"kg_per_usd": 0.0397
+},
+{
+"code": "5416A0",
+"name": "Environmental and other technical consulting services",
+"kg_per_usd": 0.0459
+},
+{
+"code": "541700",
+"name": "Scientific research and development",
+"kg_per_usd": 0.0771
+},
+{
+"code": "541800",
+"name": "Advertising and public relations",
+"kg_per_usd": 0.0552
+},
+{
+"code": "541400",
+"name": "Specialized design",
+"kg_per_usd": 0.0517
+},
+{
+"code": "541920",
+"name": "Photographers",
+"kg_per_usd": 0.0712
+},
+{
+"code": "541940",
+"name": "Veterinarians",
+"kg_per_usd": 0.107
+},
+{
+"code": "5419A0",
+"name": "Marketing research and all other miscellaneous professional, scientific, and technical services",
+"kg_per_usd": 0.0589
+},
+{
+"code": "550000",
+"name": "Company and enterprise management",
+"kg_per_usd": 0.0638
+},
+{
+"code": "561300",
+"name": "Employment services",
+"kg_per_usd": 0.029
+},
+{
+"code": "561700",
+"name": "Buildings and dwellings services",
+"kg_per_usd": 0.215
+},
+{
+"code": "561100",
+"name": "Office administration",
+"kg_per_usd": 0.0676
+},
+{
+"code": "561200",
+"name": "Facilities support",
+"kg_per_usd": 0.166
+},
+{
+"code": "561400",
+"name": "Business support",
+"kg_per_usd": 0.0782
+},
+{
+"code": "561500",
+"name": "Travel arrangement and reservation",
+"kg_per_usd": 0.0563
+},
+{
+"code": "561600",
+"name": "Investigation and security",
+"kg_per_usd": 0.0762
+},
+{
+"code": "561900",
+"name": "Other support services",
+"kg_per_usd": 0.0918
+},
+{
+"code": "562111",
+"name": "Solid waste collection",
+"kg_per_usd": 0.216
+},
+{
+"code": "562HAZ",
+"name": "Hazardous waste collection treatment and disposal",
+"kg_per_usd": 0.677
+},
+{
+"code": "562212",
+"name": "Solid waste landfilling",
+"kg_per_usd": 6.25
+},
+{
+"code": "562213",
+"name": "Solid waste combustors and incinerators",
+"kg_per_usd": 5.26
+},
+{
+"code": "562910",
+"name": "Remediation services",
+"kg_per_usd": 0.172
+},
+{
+"code": "562920",
+"name": "Material separation/recovery facilities",
+"kg_per_usd": 0.241
+},
+{
+"code": "562OTH",
+"name": "Other waste collection and treatment services",
+"kg_per_usd": 0.472
+},
+{
+"code": "562000",
+"name": "Waste management and remediation services",
+"kg_per_usd": 0.857
+},
+{
+"code": "611100",
+"name": "Elementary and secondary schools",
+"kg_per_usd": 0.185
+},
+{
+"code": "611A00",
+"name": "Colleges, universities, junior colleges, and professional schools",
+"kg_per_usd": 0.142
+},
+{
+"code": "611B00",
+"name": "Other educational services",
+"kg_per_usd": 0.0813
+},
+{
+"code": "621100",
+"name": "Physicians",
+"kg_per_usd": 0.0698
+},
+{
+"code": "621200",
+"name": "Dentists",
+"kg_per_usd": 0.0472
+},
+{
+"code": "621300",
+"name": "Healthcare practitioners (except physicians and dentists)",
+"kg_per_usd": 0.106
+},
+{
+"code": "621400",
+"name": "Outpatient healthcare",
+"kg_per_usd": 0.0804
+},
+{
+"code": "621500",
+"name": "Medical laboratories",
+"kg_per_usd": 0.0739
+},
+{
+"code": "621600",
+"name": "Home healthcare",
+"kg_per_usd": 0.119
+},
+{
+"code": "621900",
+"name": "Ambulances",
+"kg_per_usd": 0.152
+},
+{
+"code": "622000",
+"name": "Hospitals",
+"kg_per_usd": 0.136
+},
+{
+"code": "623A00",
+"name": "Nursing and community care facilities",
+"kg_per_usd": 0.128
+},
+{
+"code": "623B00",
+"name": "Residential mental retardation, mental health, substance abuse and other facilities",
+"kg_per_usd": 0.113
+},
+{
+"code": "624100",
+"name": "Individual and family services",
+"kg_per_usd": 0.0834
+},
+{
+"code": "624400",
+"name": "Child day care",
+"kg_per_usd": 0.139
+},
+{
+"code": "624A00",
+"name": "Community food, housing, and other relief services, including rehabilitation services",
+"kg_per_usd": 0.174
+},
+{
+"code": "711100",
+"name": "Performances",
+"kg_per_usd": 0.0845
+},
+{
+"code": "711200",
+"name": "Sports",
+"kg_per_usd": 0.0772
+},
+{
+"code": "711500",
+"name": "Independent artists, writers, and performers",
+"kg_per_usd": 0.0407
+},
+{
+"code": "711A00",
+"name": "Promoters and agents",
+"kg_per_usd": 0.084
+},
+{
+"code": "712000",
+"name": "Museums, historical sites, zoos, and parks",
+"kg_per_usd": 0.125
+},
+{
+"code": "713100",
+"name": "Amusement parks and arcades",
+"kg_per_usd": 0.163
+},
+{
+"code": "713200",
+"name": "Gambling establishments (except casino hotels)",
+"kg_per_usd": 0.102
+},
+{
+"code": "713900",
+"name": "Golf courses, marinas, ski resorts, fitness and other rec centers and industries",
+"kg_per_usd": 0.221
+},
+{
+"code": "721000",
+"name": "Hotels and campgrounds",
+"kg_per_usd": 0.138
+},
+{
+"code": "722110",
+"name": "Full-service restaurants",
+"kg_per_usd": 0.179
+},
+{
+"code": "722211",
+"name": "Limited-service restaurants",
+"kg_per_usd": 0.225
+},
+{
+"code": "722A00",
+"name": "All other food and drinking places",
+"kg_per_usd": 0.123
+},
+{
+"code": "811100",
+"name": "Vehicle repair",
+"kg_per_usd": 0.0828
+},
+{
+"code": "811200",
+"name": "Electronic equipment repair and maintenance",
+"kg_per_usd": 0.051
+},
+{
+"code": "811300",
+"name": "Commercial machinery repair",
+"kg_per_usd": 0.143
+},
+{
+"code": "811400",
+"name": "Household goods repair",
+"kg_per_usd": 0.0803
+},
+{
+"code": "812100",
+"name": "Salons and barber shops",
+"kg_per_usd": 0.118
+},
+{
+"code": "812200",
+"name": "Funerary services",
+"kg_per_usd": 0.0469
+},
+{
+"code": "812300",
+"name": "Dry-cleaning and laundry",
+"kg_per_usd": 0.189
+},
+{
+"code": "812900",
+"name": "Pet care, photofinishing, parking and other sundry services",
+"kg_per_usd": 0.0895
+},
+{
+"code": "813100",
+"name": "Religious organizations",
+"kg_per_usd": 0.058
+},
+{
+"code": "813A00",
+"name": "Grantmaking, giving, and social advocacy organizations",
+"kg_per_usd": 0.0435
+},
+{
+"code": "813B00",
+"name": "Civic, social, professional, and similar organizations",
+"kg_per_usd": 0.0983
+},
+{
+"code": "814000",
+"name": "Household employees",
+"kg_per_usd": 0.0002
+},
+{
+"code": "S00500",
+"name": "Federal general government (defense)",
+"kg_per_usd": 0.105
+},
+{
+"code": "S00600",
+"name": "Federal general government (nondefense)",
+"kg_per_usd": 0.0841
+},
+{
+"code": "491000",
+"name": "Postal service",
+"kg_per_usd": 0.078
+},
+{
+"code": "S00102",
+"name": "Other federal government enterprises",
+"kg_per_usd": 0.433
+},
+{
+"code": "GSLGE",
+"name": "State and local government educational services",
+"kg_per_usd": 0.183
+},
+{
+"code": "GSLGH",
+"name": "State and local government hospitals and health services",
+"kg_per_usd": 0.269
+},
+{
+"code": "GSLGO",
+"name": "State and local government other services",
+"kg_per_usd": 0.162
+},
+{
+"code": "S00203",
+"name": "Other state and local government enterprises",
+"kg_per_usd": 0.237
+},
+{
+"code": "S00402",
+"name": "Used and secondhand goods",
+"kg_per_usd": 0.0
+}
+]

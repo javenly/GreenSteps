@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Javenly Green Steps</string>
+    <string name="title_activity_main">Javenly Green Steps</string>
+    <string name="package_name">com.javenly.greensteps</string>
+    <string name="custom_url_scheme">com.javenly.greensteps</string>
+</resources>
